@@ -8,7 +8,7 @@
  //Comentario de una linea
  
     $nombre = "José María"
-    echo $nombre;
+    //echo $nombre;
 
 ?>
 </body>
