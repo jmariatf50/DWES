@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+&copy 2025 -
+<?php  
+    //CopyRight
+    echo date("Y"); 
+
+    echo date("Y");
+?>
+</body>
+</html>
